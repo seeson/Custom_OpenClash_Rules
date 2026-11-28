@@ -70,15 +70,6 @@ DOMAIN-SUFFIX,hf-mirror.com
 # DDNS
 DOMAIN-KEYWORD,synology
 DOMAIN-KEYWORD,quickconnect
-DOMAIN-SUFFIX,checkip.dyndns.org
-DOMAIN-SUFFIX,checkipv6.dyndns.org
-DOMAIN-SUFFIX,ifconfig.co
-DOMAIN-SUFFIX,api.myip.com
-DOMAIN-SUFFIX,giveup.top
-#DOMAIN-SUFFIX,ip-api.com 会影响某些 DNS 泄露检测网站的结果，暂时屏蔽
-DOMAIN-SUFFIX,ipapi.co
-DOMAIN-SUFFIX,ip6.seeip.org
-DOMAIN-SUFFIX,kit327.com
 DOMAIN-SUFFIX,members.3322.org
 
 # Windows 网络连接探测
@@ -370,6 +361,552 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# add by Rule-Bot Client / Date: 2026-11-28 20:02:15
+DOMAIN-SUFFIX,jqcha.com
+# add by Rule-Bot Client / Date: 2026-11-28 17:24:06
+DOMAIN-SUFFIX,sczhgx.com
+# add by Rule-Bot Client / Date: 2026-11-28 12:52:21
+DOMAIN-SUFFIX,09517260.com
+# add by Rule-Bot Client / Date: 2026-11-28 12:46:42
+DOMAIN-SUFFIX,b675211.com
+# add by Rule-Bot Client / Date: 2026-11-28 11:20:59
+DOMAIN-SUFFIX,fzhygame.com
+# add by Rule-Bot Client / Date: 2026-11-28 09:01:29
+DOMAIN-SUFFIX,safecaptcha.com
+# add by Rule-Bot Client / Date: 2026-11-28 09:01:21
+DOMAIN-SUFFIX,feiniaobt.com
+# add by Rule-Bot Client / Date: 2026-11-28 09:01:18
+DOMAIN-SUFFIX,gny.net
+# add by Rule-Bot Client / Date: 2026-11-28 09:01:13
+DOMAIN-SUFFIX,cilikongjian.com
+# add by Rule-Bot Client / Date: 2026-11-28 04:47:29
+DOMAIN-SUFFIX,xinxinlan.ink
+# add by Rule-Bot Client / Date: 2026-11-28 04:47:27
+DOMAIN-SUFFIX,huajian.ink
+# add by Rule-Bot Client / Date: 2026-11-28 04:47:23
+DOMAIN-SUFFIX,kaiqi.xin
+# add by Rule-Bot Client / Date: 2026-11-28 04:47:20
+DOMAIN-SUFFIX,vsoul.top
+# add by Rule-Bot Client / Date: 2026-11-28 04:47:16
+DOMAIN-SUFFIX,yeguo-duanju.online
+# add by Rule-Bot Client / Date: 2026-11-28 03:05:46
+DOMAIN-SUFFIX,teoyouth.com
+# add by Rule-Bot Client / Date: 2026-11-28 01:30:51
+DOMAIN-SUFFIX,8dks.com
+# 广西艺术学院继续教育学院自学考试助学平台 / add by Telegram user: X_X233 / Date: 2026-11-27 23:55:50
+DOMAIN-SUFFIX,gxau.net
+# add by Rule-Bot Client / Date: 2026-11-27 19:02:55
+DOMAIN-SUFFIX,tjfuxinjia.com
+# add by Rule-Bot Client / Date: 2026-11-27 19:02:36
+DOMAIN-SUFFIX,zhijiwenhua.xyz
+# add by Rule-Bot Client / Date: 2026-11-27 17:45:36
+DOMAIN-SUFFIX,gtl-test.com
+# add by Rule-Bot Client / Date: 2026-11-27 15:49:12
+DOMAIN-SUFFIX,fitkingshop.com
+# add by Rule-Bot Client / Date: 2026-11-27 00:19:12
+DOMAIN-SUFFIX,yjshai.com
+# add by Rule-Bot Client / Date: 2026-11-27 00:01:33
+DOMAIN-SUFFIX,26531313.com
+# add by Rule-Bot Client / Date: 2026-11-27 00:00:35
+DOMAIN-SUFFIX,chengguo4.com
+# add by Rule-Bot Client / Date: 2026-11-26 23:59:15
+DOMAIN-SUFFIX,41563901.com
+# add by Rule-Bot Client / Date: 2026-11-26 23:59:10
+DOMAIN-SUFFIX,14590562.com
+# add by Rule-Bot Client / Date: 2026-11-26 23:58:46
+DOMAIN-SUFFIX,60601826.com
+# add by Rule-Bot Client / Date: 2026-11-26 23:37:19
+DOMAIN-SUFFIX,mssxapp.com
+# add by Rule-Bot Client / Date: 2026-11-26 19:38:25
+DOMAIN-SUFFIX,gulufenfa.com
+# add by Rule-Bot Client / Date: 2026-11-26 16:45:05
+DOMAIN-SUFFIX,iadlioo.com
+# add by Rule-Bot Client / Date: 2026-11-26 16:44:53
+DOMAIN-SUFFIX,dccztux.com
+# add by Rule-Bot Client / Date: 2026-11-26 14:06:02
+DOMAIN-SUFFIX,upoem1.com
+# add by Rule-Bot Client / Date: 2026-11-26 04:38:16
+DOMAIN-SUFFIX,yh29798.com
+# add by Rule-Bot Client / Date: 2026-11-25 21:59:17
+DOMAIN-SUFFIX,proqianwen.com
+# add by Rule-Bot Client / Date: 2026-11-25 16:18:23
+DOMAIN-SUFFIX,zxgjw.com
+# add by Rule-Bot Client / Date: 2026-11-24 21:59:52
+DOMAIN-SUFFIX,azurpromilia.com
+# add by Rule-Bot Client / Date: 2026-11-24 21:27:36
+DOMAIN-SUFFIX,ysdps.com
+# add by Rule-Bot Client / Date: 2026-11-24 16:23:35
+DOMAIN-SUFFIX,ychpt.com
+# add by Rule-Bot Client / Date: 2026-11-24 05:36:56
+DOMAIN-SUFFIX,kuntapp.com
+# add by Rule-Bot Client / Date: 2026-11-23 22:28:42
+DOMAIN-SUFFIX,quwan.co
+# add by Rule-Bot Client / Date: 2026-11-23 15:28:14
+DOMAIN-SUFFIX,windinput.com
+# add by Rule-Bot Client / Date: 2026-11-23 10:53:00
+DOMAIN-SUFFIX,nmjsjs.com
+# add by Rule-Bot Client / Date: 2026-11-23 07:38:56
+DOMAIN-SUFFIX,aibox.eu.org
+# add by Telegram user: JinjerTK / Date: 2026-11-23 00:03:34
+DOMAIN-SUFFIX,jiaohukejian.com
+# add by Rule-Bot Client / Date: 2026-11-22 23:36:47
+DOMAIN-SUFFIX,fexsqz.com
+# add by Rule-Bot Client / Date: 2026-11-22 13:02:47
+DOMAIN-SUFFIX,gslock.com
+# add by Rule-Bot Client / Date: 2026-11-22 06:10:25
+DOMAIN-SUFFIX,jiangyuxj.com
+# add by Rule-Bot Client / Date: 2026-11-22 06:10:22
+DOMAIN-SUFFIX,lujiangct.top
+# add by Rule-Bot Client / Date: 2026-11-22 00:31:16
+DOMAIN-SUFFIX,6z2h1lycfw.cc
+# add by Rule-Bot Client / Date: 2026-11-21 23:24:26
+DOMAIN-SUFFIX,panso.vip
+# add by Rule-Bot Client / Date: 2026-11-21 23:24:03
+DOMAIN-SUFFIX,misoso.cc
+# add by Rule-Bot Client / Date: 2026-11-21 23:23:37
+DOMAIN-SUFFIX,wpys.cc
+# add by Rule-Bot Client / Date: 2026-11-21 20:07:26
+DOMAIN-SUFFIX,7189099.com
+# add by Rule-Bot Client / Date: 2026-11-21 15:51:27
+DOMAIN-SUFFIX,cc-gateway.com
+# add by Rule-Bot Client / Date: 2026-11-21 15:50:44
+DOMAIN-SUFFIX,4xvr.net
+# add by Rule-Bot Client / Date: 2026-11-21 15:50:05
+DOMAIN-SUFFIX,ydxian.xyz
+# add by Rule-Bot Client / Date: 2026-11-21 14:46:33
+DOMAIN-SUFFIX,smartbed.ink
+# add by Rule-Bot Client / Date: 2026-11-21 14:46:31
+DOMAIN-SUFFIX,czssdgz.com
+# add by Rule-Bot Client / Date: 2026-11-21 14:46:28
+DOMAIN-SUFFIX,sofan.in
+# add by Rule-Bot Client / Date: 2026-11-21 09:57:28
+DOMAIN-SUFFIX,azpromotion.com
+# add by Rule-Bot Client / Date: 2026-11-21 02:43:51
+DOMAIN-SUFFIX,arctime.pro
+# add by Rule-Bot Client / Date: 2026-11-21 00:42:09
+DOMAIN-SUFFIX,ho9.cc
+# add by Rule-Bot Client / Date: 2026-11-21 00:42:03
+DOMAIN-SUFFIX,cfysoft.cc
+# add by Rule-Bot Client / Date: 2026-11-21 00:02:51
+DOMAIN-SUFFIX,36dm.club
+# add by Rule-Bot Client / Date: 2026-11-21 00:00:35
+DOMAIN-SUFFIX,ruan789.com
+# add by Rule-Bot Client / Date: 2026-11-21 00:00:06
+DOMAIN-SUFFIX,heifeichixu.com
+# add by Rule-Bot Client / Date: 2026-11-20 23:59:55
+DOMAIN-SUFFIX,xmsnh.com
+# add by Rule-Bot Client / Date: 2026-11-20 23:59:49
+DOMAIN-SUFFIX,cdqyjh.top
+# add by Rule-Bot Client / Date: 2026-11-20 23:46:09
+DOMAIN-SUFFIX,34619481.com
+# add by Rule-Bot Client / Date: 2026-11-20 23:40:35
+DOMAIN-SUFFIX,1254225.com
+# add by Rule-Bot Client / Date: 2026-11-20 23:40:30
+DOMAIN-SUFFIX,1335273.com
+# add by Rule-Bot Client / Date: 2026-11-20 22:50:28
+DOMAIN-SUFFIX,xinyonghome.com
+# add by Rule-Bot Client / Date: 2026-11-20 19:00:40
+DOMAIN-SUFFIX,tvustream.com
+# add by Rule-Bot Client / Date: 2026-11-20 18:57:38
+DOMAIN-SUFFIX,ioapk.com
+# add by Rule-Bot Client / Date: 2026-11-20 16:48:02
+DOMAIN-SUFFIX,jzywy.com
+# add by Rule-Bot Client / Date: 2026-11-20 08:08:19
+DOMAIN-SUFFIX,yuanqidesk3.com
+# add by Rule-Bot Client / Date: 2026-11-19 20:32:41
+DOMAIN-SUFFIX,icitycdn.com
+# add by Rule-Bot Client / Date: 2026-11-19 19:26:00
+DOMAIN-SUFFIX,webportal.top
+# add by Rule-Bot Client / Date: 2026-11-19 15:16:39
+DOMAIN-SUFFIX,yueyouqu.com
+# add by Rule-Bot Client / Date: 2026-11-19 09:41:32
+DOMAIN-SUFFIX,znigddzwz.cc
+# add by Rule-Bot Client / Date: 2026-11-19 05:28:20
+DOMAIN-SUFFIX,kanv7k.live
+# add by Rule-Bot Client / Date: 2026-11-18 22:24:27
+DOMAIN-SUFFIX,visaselectrewardhk.com
+# add by Rule-Bot Client / Date: 2026-11-18 22:22:57
+DOMAIN-SUFFIX,wirefee.site
+# add by Rule-Bot Client / Date: 2026-11-18 18:55:48
+DOMAIN-SUFFIX,wget.la
+# add by Rule-Bot Client / Date: 2026-11-18 18:51:52
+DOMAIN-SUFFIX,zsdc.eu.org
+# add by Rule-Bot Client / Date: 2026-11-18 17:34:25
+DOMAIN-SUFFIX,ygdj17.com
+# add by Rule-Bot Client / Date: 2026-11-18 16:10:36
+DOMAIN-SUFFIX,claisly.com
+# add by Rule-Bot Client / Date: 2026-11-18 16:10:32
+DOMAIN-SUFFIX,wyswgb.com
+# add by Rule-Bot Client / Date: 2026-11-18 15:14:41
+DOMAIN-SUFFIX,ymm56-cdn.com
+# add by Rule-Bot Client / Date: 2026-11-18 11:36:56
+DOMAIN-SUFFIX,mikus.ink
+# add by Rule-Bot Client / Date: 2026-11-18 04:35:47
+DOMAIN-SUFFIX,isbestgame.com
+# add by Rule-Bot Client / Date: 2026-11-18 00:09:23
+DOMAIN-SUFFIX,mfpt8g.com
+# add by Rule-Bot Client / Date: 2026-11-17 18:35:04
+DOMAIN-SUFFIX,gxqmeiwujun.com
+# add by Rule-Bot Client / Date: 2026-11-17 18:07:55
+DOMAIN-SUFFIX,sxjd.ink
+# add by Rule-Bot Client / Date: 2026-11-17 17:07:21
+DOMAIN-SUFFIX,mobbananagame.com
+# add by Rule-Bot Client / Date: 2026-11-17 15:13:50
+DOMAIN-SUFFIX,woca.fun
+# add by Rule-Bot Client / Date: 2026-11-17 15:13:10
+DOMAIN-SUFFIX,ataw.top
+# add by Rule-Bot Client / Date: 2026-11-17 15:13:04
+DOMAIN-SUFFIX,bfr2.top
+# add by Rule-Bot Client / Date: 2026-11-17 14:15:17
+DOMAIN-SUFFIX,oemdss.com
+# add by Rule-Bot Client / Date: 2026-11-17 13:42:59
+DOMAIN-SUFFIX,360luxiang.com
+# add by Rule-Bot Client / Date: 2026-11-17 10:17:36
+DOMAIN-SUFFIX,dingdongbao.com
+# add by Rule-Bot Client / Date: 2026-11-17 02:32:48
+DOMAIN-SUFFIX,pheicloud.com
+# add by Rule-Bot Client / Date: 2026-11-16 23:03:42
+DOMAIN-SUFFIX,88923531.com
+# add by Rule-Bot Client / Date: 2026-11-16 23:00:10
+DOMAIN-SUFFIX,77505113.com
+# add by Rule-Bot Client / Date: 2026-11-16 23:00:05
+DOMAIN-SUFFIX,33442805.com
+# add by Rule-Bot Client / Date: 2026-11-16 22:59:56
+DOMAIN-SUFFIX,66298845.com
+# add by Rule-Bot Client / Date: 2026-11-16 22:54:29
+DOMAIN-SUFFIX,yojoy.mobi
+# add by Rule-Bot Client / Date: 2026-11-16 22:54:26
+DOMAIN-SUFFIX,yojoy.vip
+# add by Rule-Bot Client / Date: 2026-11-16 22:54:23
+DOMAIN-SUFFIX,theyojoy.com
+# add by Rule-Bot Client / Date: 2026-11-16 21:39:22
+DOMAIN-SUFFIX,mfosunhani.com
+# add by Rule-Bot Client / Date: 2026-11-16 17:42:43
+DOMAIN-SUFFIX,u77.games
+# add by Rule-Bot Client / Date: 2026-11-16 17:42:34
+DOMAIN-SUFFIX,litepan.top
+# add by Rule-Bot Client / Date: 2026-11-16 16:20:08
+DOMAIN-SUFFIX,jtti.cc
+# add by Rule-Bot Client / Date: 2026-11-16 14:29:12
+DOMAIN-SUFFIX,jjwer.com
+# add by Rule-Bot Client / Date: 2026-11-16 12:37:11
+DOMAIN-SUFFIX,shemen365.com
+# add by Rule-Bot Client / Date: 2026-11-16 11:44:03
+DOMAIN-SUFFIX,manbangcredit.com
+# add by Telegram user: JinjerTK / Date: 2026-11-16 10:57:01
+DOMAIN-SUFFIX,kelexuexi.com
+# add by Rule-Bot Client / Date: 2026-11-16 00:15:36
+DOMAIN-SUFFIX,lx51ib3szv.cc
+# add by Rule-Bot Client / Date: 2026-11-15 23:40:03
+DOMAIN-SUFFIX,metrix.bar
+# add by Rule-Bot Client / Date: 2026-11-15 19:49:11
+DOMAIN-SUFFIX,sxjkj22.top
+# add by Rule-Bot Client / Date: 2026-11-15 18:29:16
+DOMAIN-SUFFIX,adgo.top
+# add by Rule-Bot Client / Date: 2026-11-15 12:21:15
+DOMAIN-SUFFIX,idc.cash
+# add by Rule-Bot Client / Date: 2026-11-15 09:24:11
+DOMAIN-SUFFIX,mytentv.com
+# add by Rule-Bot Client / Date: 2026-11-15 00:47:14
+DOMAIN-SUFFIX,r11cc.com
+# add by Rule-Bot Client / Date: 2026-11-15 00:47:06
+DOMAIN-SUFFIX,aroychmdcl.cc
+# add by Rule-Bot Client / Date: 2026-11-15 00:46:39
+DOMAIN-SUFFIX,6apzfdx.com
+# add by Rule-Bot Client / Date: 2026-11-15 00:45:47
+DOMAIN-SUFFIX,nht5dbh.cc
+# add by Telegram user: mpbizn / Date: 2026-11-14 21:30:35
+DOMAIN-SUFFIX,guazi.fun
+# add by Rule-Bot Client / Date: 2026-11-14 21:16:31
+DOMAIN-SUFFIX,yishares.com
+# 天津首创供水 / add by Telegram user: shmily1866 / Date: 2026-11-14 18:46:11
+DOMAIN-SUFFIX,tjnhscgs.com
+# add by Rule-Bot Client / Date: 2026-11-14 11:56:47
+DOMAIN-SUFFIX,betaints.com
+# add by Rule-Bot Client / Date: 2026-11-14 08:42:19
+DOMAIN-SUFFIX,remo.video
+# add by Rule-Bot Client / Date: 2026-11-14 07:38:49
+DOMAIN-SUFFIX,iflytck.com
+# add by Rule-Bot Client / Date: 2026-11-14 07:38:34
+DOMAIN-SUFFIX,litemob.vip
+# add by Rule-Bot Client / Date: 2026-11-14 07:38:19
+DOMAIN-SUFFIX,zyxwvutsrqpo.com
+# add by Rule-Bot Client / Date: 2026-11-14 07:38:09
+DOMAIN-SUFFIX,zaohaowu.net
+# add by Rule-Bot Client / Date: 2026-11-14 07:38:03
+DOMAIN-SUFFIX,hi3d.ai
+# add by Rule-Bot Client / Date: 2026-11-14 06:31:44
+DOMAIN-SUFFIX,1panel.dev
+# add by Rule-Bot Client / Date: 2026-11-14 03:40:31
+DOMAIN-SUFFIX,argslink.com
+# add by Rule-Bot Client / Date: 2026-11-14 03:03:38
+DOMAIN-SUFFIX,suiwan.com
+# add by Rule-Bot Client / Date: 2026-11-13 22:12:27
+DOMAIN-SUFFIX,anzz.site
+# add by Rule-Bot Client / Date: 2026-11-13 19:02:21
+DOMAIN-SUFFIX,xmearth.online
+# add by Rule-Bot Client / Date: 2026-11-13 18:57:00
+DOMAIN-SUFFIX,socbro.com
+# add by Rule-Bot Client / Date: 2026-11-13 17:07:02
+DOMAIN-SUFFIX,jianzhixiaoke.net
+# add by Rule-Bot Client / Date: 2026-11-13 10:43:58
+DOMAIN-SUFFIX,sh-playmax.com
+# add by Rule-Bot Client / Date: 2026-11-13 07:42:41
+DOMAIN-SUFFIX,zendao8.top
+# add by Rule-Bot Client / Date: 2026-11-13 04:33:54
+DOMAIN-SUFFIX,xiaokuai.com
+# add by Rule-Bot Client / Date: 2026-11-13 03:14:39
+DOMAIN-SUFFIX,shirui3.com
+# add by Rule-Bot Client / Date: 2026-11-13 00:13:32
+DOMAIN-SUFFIX,rockchips.net
+# add by Rule-Bot Client / Date: 2026-11-12 23:25:36
+DOMAIN-SUFFIX,mayihttp.com
+# add by Rule-Bot Client / Date: 2026-11-12 23:24:51
+DOMAIN-SUFFIX,smartryan.com
+# add by Rule-Bot Client / Date: 2026-11-12 16:36:19
+DOMAIN-SUFFIX,u7ygkovbl.cc
+# add by Rule-Bot Client / Date: 2026-11-12 00:33:22
+DOMAIN-SUFFIX,04805545.com
+# add by Rule-Bot Client / Date: 2026-11-10 21:53:29
+DOMAIN-SUFFIX,verdigz.com
+# add by Rule-Bot Client / Date: 2026-11-10 09:06:02
+DOMAIN-SUFFIX,liangyuji.com
+# add by Rule-Bot Client / Date: 2026-11-10 02:46:31
+DOMAIN-SUFFIX,chyqaq.online
+# add by Rule-Bot Client / Date: 2026-11-09 21:34:53
+DOMAIN-SUFFIX,chaoway.net
+# add by Rule-Bot Client / Date: 2026-11-09 19:20:23
+DOMAIN-SUFFIX,szyrtech.com
+# add by Rule-Bot Client / Date: 2026-11-09 19:20:20
+DOMAIN-SUFFIX,chixiatech.com
+# add by Rule-Bot Client / Date: 2026-11-09 19:19:31
+DOMAIN-SUFFIX,wlygrowth.com
+# add by Rule-Bot Client / Date: 2026-11-09 04:21:39
+DOMAIN-SUFFIX,btgpy.com
+# add by Rule-Bot Client / Date: 2026-11-09 03:18:04
+DOMAIN-SUFFIX,ichongjiayuan.com
+# add by Rule-Bot Client / Date: 2026-11-09 03:18:01
+DOMAIN-SUFFIX,nanjyiyun.com
+# add by Rule-Bot Client / Date: 2026-11-09 02:24:40
+DOMAIN-SUFFIX,yikeapi.com
+# add by Rule-Bot Client / Date: 2026-11-09 02:24:29
+DOMAIN-SUFFIX,qswpt.com
+# add by Rule-Bot Client / Date: 2026-11-09 01:49:11
+DOMAIN-SUFFIX,jingxi-wl.com
+# add by Rule-Bot Client / Date: 2026-11-08 22:24:44
+DOMAIN-SUFFIX,uploadlog.com
+# add by Rule-Bot Client / Date: 2026-11-08 21:38:10
+DOMAIN-SUFFIX,huangyusz.space
+# add by Rule-Bot Client / Date: 2026-11-08 20:14:13
+DOMAIN-SUFFIX,superpande.com
+# add by Rule-Bot Client / Date: 2026-11-08 19:17:14
+DOMAIN-SUFFIX,libtv.com
+# add by Rule-Bot Client / Date: 2026-11-08 19:16:31
+DOMAIN-SUFFIX,dldcsj.com
+# add by Rule-Bot Client / Date: 2026-11-08 19:16:27
+DOMAIN-SUFFIX,373979.cc
+# add by Rule-Bot Client / Date: 2026-11-08 18:18:05
+DOMAIN-SUFFIX,mssdag.com
+# add by Rule-Bot Client / Date: 2026-11-08 18:16:26
+DOMAIN-SUFFIX,jztysg.com
+# add by Rule-Bot Client / Date: 2026-11-08 18:16:24
+DOMAIN-SUFFIX,ifawj9hvvl.com
+# add by Rule-Bot Client / Date: 2026-11-08 18:16:14
+DOMAIN-SUFFIX,edyr2ip7zg.com
+# add by Rule-Bot Client / Date: 2026-11-08 13:27:55
+DOMAIN-SUFFIX,37rk0rihje.com
+# add by Rule-Bot Client / Date: 2026-11-08 13:27:53
+DOMAIN-SUFFIX,1o057bolbb.com
+# add by Rule-Bot Client / Date: 2026-11-08 13:27:49
+DOMAIN-SUFFIX,f691ax6.cc
+# add by Rule-Bot Client / Date: 2026-11-08 13:27:38
+DOMAIN-SUFFIX,nq6jitu4y.com
+# add by Rule-Bot Client / Date: 2026-11-08 13:27:36
+DOMAIN-SUFFIX,08137tabw.com
+# add by Rule-Bot Client / Date: 2026-11-07 21:10:26
+DOMAIN-SUFFIX,theshikilab.com
+# add by Rule-Bot Client / Date: 2026-11-07 20:32:35
+DOMAIN-SUFFIX,mb518.com
+# add by Rule-Bot Client / Date: 2026-11-07 19:58:47
+DOMAIN-SUFFIX,zxstech.com
+# add by Rule-Bot Client / Date: 2026-11-07 19:52:38
+DOMAIN-SUFFIX,iya365.com
+# add by Rule-Bot Client / Date: 2026-11-07 18:14:53
+DOMAIN-SUFFIX,ctzpj.com
+# add by Rule-Bot Client / Date: 2026-11-07 16:34:00
+DOMAIN-SUFFIX,hanbodianzi.com
+# add by Rule-Bot Client / Date: 2026-11-07 16:12:12
+DOMAIN-SUFFIX,dggdjt.com
+# add by Rule-Bot Client / Date: 2026-11-07 04:38:30
+DOMAIN-SUFFIX,870833.com
+# add by Rule-Bot Client / Date: 2026-11-07 04:38:12
+DOMAIN-SUFFIX,bro.pw
+# add by Rule-Bot Client / Date: 2026-11-07 04:08:04
+DOMAIN-SUFFIX,rocrp.net
+# add by Rule-Bot Client / Date: 2026-11-07 02:37:26
+DOMAIN-SUFFIX,vryfh.top
+# add by Rule-Bot Client / Date: 2026-11-07 01:57:56
+DOMAIN-SUFFIX,gexuanyi.top
+# add by Rule-Bot Client / Date: 2026-11-06 20:21:31
+DOMAIN-SUFFIX,fullo.top
+# add by Rule-Bot Client / Date: 2026-11-06 18:41:49
+DOMAIN-SUFFIX,agi2rjr.cc
+# add by Rule-Bot Client / Date: 2026-11-06 09:16:23
+DOMAIN-SUFFIX,kuleu.com
+# add by Rule-Bot Client / Date: 2026-11-06 08:12:12
+DOMAIN-SUFFIX,ldd678.com
+# add by Rule-Bot Client / Date: 2026-11-06 08:12:09
+DOMAIN-SUFFIX,zudanje.com
+# add by Rule-Bot Client / Date: 2026-11-06 06:06:37
+DOMAIN-SUFFIX,htfzsdk.com
+# add by Rule-Bot Client / Date: 2026-11-06 06:06:26
+DOMAIN-SUFFIX,g7c3wqc.cc
+# add by Rule-Bot Client / Date: 2026-11-06 06:06:16
+DOMAIN-SUFFIX,a047.com
+# add by Rule-Bot Client / Date: 2026-11-06 06:06:01
+DOMAIN-SUFFIX,wshifen.com
+# add by Rule-Bot Client / Date: 2026-11-06 05:04:36
+DOMAIN-SUFFIX,miaona.app
+# add by Rule-Bot Client / Date: 2026-11-06 05:03:55
+DOMAIN-SUFFIX,mulingyuer.com
+# add by Rule-Bot Client / Date: 2026-11-06 05:03:41
+DOMAIN-SUFFIX,43645202.com
+# add by Rule-Bot Client / Date: 2026-11-06 04:52:29
+DOMAIN-SUFFIX,huya999.com
+# add by Rule-Bot Client / Date: 2026-11-06 04:00:46
+DOMAIN-SUFFIX,anwaben.com
+# add by Rule-Bot Client / Date: 2026-11-06 04:00:38
+DOMAIN-SUFFIX,lfdapengu.com
+# add by Rule-Bot Client / Date: 2026-11-06 04:00:33
+DOMAIN-SUFFIX,80168930.com
+# add by Rule-Bot Client / Date: 2026-11-06 04:00:02
+DOMAIN-SUFFIX,danji.xin
+# add by Rule-Bot Client / Date: 2026-11-06 03:59:57
+DOMAIN-SUFFIX,mbm06.com
+# add by Rule-Bot Client / Date: 2026-11-06 03:59:54
+DOMAIN-SUFFIX,bxjddjt.com
+# add by Rule-Bot Client / Date: 2026-11-06 02:51:25
+DOMAIN-SUFFIX,i6z7t5.com
+# add by Rule-Bot Client / Date: 2026-11-06 01:49:58
+DOMAIN-SUFFIX,yydsys.de
+# add by Rule-Bot Client / Date: 2026-11-06 01:49:03
+DOMAIN-SUFFIX,nxog.fun
+# add by Rule-Bot Client / Date: 2026-11-06 00:48:38
+DOMAIN-SUFFIX,jyg4352.cc
+# add by Rule-Bot Client / Date: 2026-11-06 00:00:43
+DOMAIN-SUFFIX,gjjwgp3n.com
+# add by Rule-Bot Client / Date: 2026-11-05 23:14:52
+DOMAIN-SUFFIX,montain.top
+# add by Rule-Bot Client / Date: 2026-11-05 23:12:52
+DOMAIN-SUFFIX,wmvbo.com
+# add by Rule-Bot Client / Date: 2026-11-05 22:44:53
+DOMAIN-SUFFIX,smw9t0a.cc
+# add by Rule-Bot Client / Date: 2026-11-05 21:40:30
+DOMAIN-SUFFIX,pupumall.cc
+# add by Rule-Bot Client / Date: 2026-11-05 21:40:23
+DOMAIN-SUFFIX,csrqoa.com
+# add by Rule-Bot Client / Date: 2026-11-05 21:39:50
+DOMAIN-SUFFIX,guiguiya.com
+# add by Rule-Bot Client / Date: 2026-11-05 21:15:11
+DOMAIN-SUFFIX,eezygoapi.com
+# add by Rule-Bot Client / Date: 2026-11-05 20:45:36
+DOMAIN-SUFFIX,sxdidc.com
+# add by Rule-Bot Client / Date: 2026-11-05 20:39:03
+DOMAIN-SUFFIX,lmm85.com
+# add by Rule-Bot Client / Date: 2026-11-05 19:38:59
+DOMAIN-SUFFIX,mochadj.com
+# add by Rule-Bot Client / Date: 2026-11-05 19:38:31
+DOMAIN-SUFFIX,cloudseekr.com
+# add by Rule-Bot Client / Date: 2026-11-05 18:44:46
+DOMAIN-SUFFIX,chengguodj.com
+# add by Rule-Bot Client / Date: 2026-11-05 17:37:17
+DOMAIN-SUFFIX,huangguoai.ai
+# add by Rule-Bot Client / Date: 2026-11-05 17:37:02
+DOMAIN-SUFFIX,sysbbs.com
+# add by Rule-Bot Client / Date: 2026-11-05 17:36:56
+DOMAIN-SUFFIX,ycoo.net
+# add by Rule-Bot Client / Date: 2026-11-05 16:12:43
+DOMAIN-SUFFIX,mzbcars.com
+# add by Rule-Bot Client / Date: 2026-11-05 15:28:38
+DOMAIN-SUFFIX,taosirenli.top
+# add by Rule-Bot Client / Date: 2026-11-05 11:47:27
+DOMAIN-SUFFIX,hoyoget.com
+# add by Rule-Bot Client / Date: 2026-11-05 11:45:11
+DOMAIN-SUFFIX,youkuimg.icu
+# add by Rule-Bot Client / Date: 2026-11-05 01:03:27
+DOMAIN-SUFFIX,ro1029mango.com
+# add by Rule-Bot Client / Date: 2026-11-05 01:02:35
+DOMAIN-SUFFIX,zi1029panda.top
+# add by Rule-Bot Client / Date: 2026-11-05 01:02:33
+DOMAIN-SUFFIX,xincili01ng.top
+# add by Rule-Bot Client / Date: 2026-11-05 01:00:02
+DOMAIN-SUFFIX,cilizhai.net
+# add by Rule-Bot Client / Date: 2026-11-04 19:52:12
+DOMAIN-SUFFIX,greennet-inc.com
+# add by Rule-Bot Client / Date: 2026-11-04 17:16:29
+DOMAIN-SUFFIX,wt2zxk.com
+# add by Rule-Bot Client / Date: 2026-11-04 16:43:28
+DOMAIN-SUFFIX,darwinchow.com
+# add by Rule-Bot Client / Date: 2026-11-04 16:43:22
+DOMAIN-SUFFIX,264788.xyz
+# add by Rule-Bot Client / Date: 2026-11-04 15:05:35
+DOMAIN-SUFFIX,cqhy.fun
+# add by Rule-Bot Client / Date: 2026-11-04 04:44:41
+DOMAIN-SUFFIX,stargame.group
+# add by Rule-Bot Client / Date: 2026-11-04 04:03:47
+DOMAIN-SUFFIX,chatlabs.net
+# add by Rule-Bot Client / Date: 2026-11-03 23:27:48
+DOMAIN-SUFFIX,ftsup.com
+# add by Rule-Bot Client / Date: 2026-11-03 20:17:39
+DOMAIN-SUFFIX,meimuyingxiao.com
+# add by Rule-Bot Client / Date: 2026-11-03 20:01:46
+DOMAIN-SUFFIX,qdgsny.com
+# add by Telegram user: zhangzz / Date: 2026-11-03 19:21:35
+DOMAIN-SUFFIX,arena-cn.com
+# add by Rule-Bot Client / Date: 2026-11-03 14:46:51
+DOMAIN-SUFFIX,zxp7.cc
+# add by Rule-Bot Client / Date: 2026-11-03 13:10:13
+DOMAIN-SUFFIX,lhndksn.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:10:09
+DOMAIN-SUFFIX,pdhnx.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:10:06
+DOMAIN-SUFFIX,ehdjskx.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:10:04
+DOMAIN-SUFFIX,nhjdixj.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:10:01
+DOMAIN-SUFFIX,fhendj.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:09:59
+DOMAIN-SUFFIX,bhduhs.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:09:56
+DOMAIN-SUFFIX,ghejdls.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:09:53
+DOMAIN-SUFFIX,dhjsnx.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:09:51
+DOMAIN-SUFFIX,adbnjg.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:09:48
+DOMAIN-SUFFIX,ijdhend.com
+# add by Rule-Bot Client / Date: 2026-11-03 13:09:45
+DOMAIN-SUFFIX,ohdnhxj.com
+# add by Rule-Bot Client / Date: 2026-11-03 12:50:23
+DOMAIN-SUFFIX,huabangshou.com
+# add by Rule-Bot Client / Date: 2026-11-03 12:00:56
+DOMAIN-SUFFIX,xiaodingfang.com
+# add by Rule-Bot Client / Date: 2026-11-03 01:01:52
+DOMAIN-SUFFIX,lianguo-tech.com
+# add by Rule-Bot Client / Date: 2026-11-03 00:59:33
+DOMAIN-SUFFIX,tracker.ink
+# add by Rule-Bot Client / Date: 2026-11-03 00:29:16
+DOMAIN-SUFFIX,linkease.net
+# add by Rule-Bot Client / Date: 2026-11-02 14:28:22
+DOMAIN-SUFFIX,cyberpig.tech
+# add by Rule-Bot Client / Date: 2026-11-02 13:05:55
+DOMAIN-SUFFIX,52ywp.com
+# add by Rule-Bot Client / Date: 2026-11-02 11:44:48
+DOMAIN-SUFFIX,skyts.net
+# add by Rule-Bot Client / Date: 2026-11-02 05:49:12
+DOMAIN-SUFFIX,dd3862.com
+# add by Rule-Bot Client / Date: 2026-11-02 01:21:59
+DOMAIN-SUFFIX,225284.xyz
 # add by Rule-Bot Client / Date: 2026-11-02 00:01:15
 DOMAIN-SUFFIX,kkmmy.com
 # add by Rule-Bot Client / Date: 2026-11-01 23:11:49
@@ -938,8 +1475,6 @@ DOMAIN-SUFFIX,mfdqsc.com
 DOMAIN-SUFFIX,founderyt.com
 # add by Rule-Bot Client / Date: 2026-08-31 16:14:12
 DOMAIN-SUFFIX,myfenghua.com
-# add by Rule-Bot Client / Date: 2026-08-31 13:22:09
-DOMAIN-SUFFIX,mypikpak.net
 # add by Rule-Bot Client / Date: 2026-08-31 12:27:46
 DOMAIN-SUFFIX,calmate.cc
 # add by Rule-Bot Client / Date: 2026-08-31 12:18:05
