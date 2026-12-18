@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Proxy.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Proxy.list
-# TOTAL: 25
+# TOTAL: 28
 
 payload:
   - '+.7pzzv.us'
@@ -29,3 +29,6 @@ payload:
   - '+.shewang.net'
   - '+.stun.playstation.net'
   - '+.xn--ngstr-lra8j.com'
+  - 'tailscale.com'
+  - 'ts.net'
+  - 'www.tailscale.com'

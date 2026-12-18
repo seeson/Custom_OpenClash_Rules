@@ -6,6 +6,9 @@
 payload:
   - DOMAIN-KEYWORD,rutracker
   - DOMAIN-KEYWORD,torrentqq
+  - DOMAIN,tailscale.com
+  - DOMAIN,ts.net
+  - DOMAIN,www.tailscale.com
   - DOMAIN-SUFFIX,7pzzv.us
   - DOMAIN-SUFFIX,arduino.cc
   - DOMAIN-SUFFIX,badasstorrents.com
