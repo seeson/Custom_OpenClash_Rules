@@ -1,14 +1,14 @@
 # Generated from rule/Custom_Proxy.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Proxy.list
-# TOTAL: 28
+# TOTAL: 31
 
 payload:
-  - DOMAIN-KEYWORD,rutracker
-  - DOMAIN-KEYWORD,torrentqq
   - DOMAIN,tailscale.com
   - DOMAIN,ts.net
   - DOMAIN,www.tailscale.com
+  - DOMAIN-KEYWORD,rutracker
+  - DOMAIN-KEYWORD,torrentqq
   - DOMAIN-SUFFIX,7pzzv.us
   - DOMAIN-SUFFIX,arduino.cc
   - DOMAIN-SUFFIX,badasstorrents.com
